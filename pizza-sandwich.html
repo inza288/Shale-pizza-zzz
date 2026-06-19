@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Shale Pizza Sandwiches</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Josefin+Sans"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Nothing+You+Could+Do"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css" />
+    <link rel="stylesheet" href="css/animate.css" />
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="css/magnific-popup.css" />
+    <link rel="stylesheet" href="css/aos.css" />
+    <link rel="stylesheet" href="css/ionicons.min.css" />
+    <link rel="stylesheet" href="css/bootstrap-datepicker.css" />
+    <link rel="stylesheet" href="css/jquery.timepicker.css" />
+    <link rel="stylesheet" href="css/flaticon.css" />
+    <link rel="stylesheet" href="css/icomoon.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light"
+      id="myNavbar"
+    ></nav>
+    <div class="container-wrap mt-5 mb-5"> <h1 class="text-whit text-center">PIZZA-SANDWICHES</h1></div>
+
+    <div class="container-wrap mt-5 mb-5">
+      <div class="row no-gutters d-flex" id="showPizzaSandwichData"></div>
+    </div>
+
+    <footer class="ftco-footer ftco-section img" id="myfooter">
+      <div class="overlay"></div>
+    </footer>
+
+    <script>
+      var pizzaSandwichData = [
+        {
+          name: "Ultimate Cheese Burst",
+          description: "A rich combination of melted mozzarella, cheddar, and garlic butter, creating a savory cheese explosion.",
+          price: 6.99,
+          image: "images/sandwich.jpg",
+        },
+        {
+          name: "Veggie Paradise",
+          description: "A healthy mix of fresh tomatoes, bell peppers, onions, olives, and spinach, topped with a tangy pizza sauce.",
+          price: 5.49,
+          image: "images/psandwich1.jpg",
+        },
+        {
+          name: "Smoky BBQ Chicken",
+          description: "Tender grilled chicken smothered in smoky BBQ sauce, melted cheese, and a touch of cilantro.",
+          price: 7.99,
+          image: "images/sandwich2.jpg",
+        },
+        {
+          name: "Pepperoni Perfection",
+          description: "Classic pepperoni, melted cheese, and a dash of oregano for that authentic Italian flavor.",
+          price: 6.49,
+          image: "images/sanwich3.jpg",
+        },
+        {
+          name: "Spicy Heatwave",
+          description: "Zesty jalapeños paired with creamy cheese and a tangy tomato sauce for a perfect spicy kick.",
+          price: 6.29,
+          image: "images/sandwich4.jpg",
+        },
+        {
+          name: "Classic Margherita",
+          description: "A simple yet delicious combination of fresh tomato, mozzarella, and fragrant basil leaves.",
+          price: 5.99,
+          image: "images/sandwich5.jpg",
+        },
+        {
+          name: "Margherita Delight",
+          description: "Tomatoes, mozzarella cheese, and fresh basil leaves on crispy bread, drizzled with olive oil.",
+          price: 5.99,
+          image: "images/psandwich1.jpg",
+        },
+        {
+          name: "Fresh Tomato Basil",
+          description: "Fresh, ripe tomatoes and creamy mozzarella with basil for a light, flavorful bite.",
+          price: 5.99,
+          image: "images/psandwich2.jpg",
+        },
+        {
+          name: "Mozzarella Basil Bliss",
+          description: "A traditional delight featuring tomatoes, mozzarella, and basil on a perfectly toasted sandwich.",
+          price: 5.99,
+          image: "images/psandwich3.jpg",
+        },
+        {
+          name: "Tomato Basil Classic",
+          description: "A mouthwatering blend of mozzarella, tomatoes, and fresh basil leaves, drizzled with olive oil.",
+          price: 5.99,
+          image: "images/psandwich4.jpg",
+        },
+        {
+          name: "Basil & Mozzarella Bites",
+          description: "A classic combination of mozzarella cheese, tomatoes, and aromatic basil leaves.",
+          price: 5.99,
+          image: "images/psandwich5.jpg",
+        },
+        {
+          name: "Tomato Basil Freshness",
+          description: "Fresh mozzarella, tomatoes, and basil come together in this refreshing, satisfying sandwich.",
+          price: 5.99,
+          image: "images/psandwich6.jpg",
+        },
+        {
+          name: "Fresh Basil Delight",
+          description: "The perfect blend of fresh mozzarella, tomatoes, and basil on a toasted sandwich roll.",
+          price: 5.99,
+          image: "images/psandwich7.jpg",
+        },
+        {
+          name: "Mozzarella Tomato Burst",
+          description: "A delicious combination of creamy mozzarella, sweet tomatoes, and fresh basil leaves.",
+          price: 5.99,
+          image: "images/psandwich8.jpg",
+        },
+        {
+          name: "Basil Mozzarella Crush",
+          description: "A simple yet flavorful sandwich with mozzarella, tomatoes, and fragrant basil.",
+          price: 5.99,
+          image: "images/psandwich9.jpg",
+        },
+        {
+          name: "Tomato & Basil Bliss",
+          description: "Taste the freshness of mozzarella, tomatoes, and basil in this classic Italian-inspired sandwich.",
+          price: 5.99,
+          image: "images/psandwich10.jpg",
+        },
+        {
+          name: "Pure Margherita",
+          description: "A refreshing mix of mozzarella, ripe tomatoes, and fresh basil, perfect for any time of day.",
+          price: 5.99,
+          image: "images/psandwich11.webp",
+        },
+        {
+          name: "Tomato Basil Classic",
+          description: "This classic sandwich features fresh mozzarella, tomatoes, and basil for a delightful taste.",
+          price: 5.99,
+          image: "images/psandwich12.jpg",
+        },
+        {
+          name: "Herb Infused Margherita",
+          description: "Fresh mozzarella cheese and sweet tomatoes topped with fragrant basil leaves, a true Italian delight.",
+          price: 5.99,
+          image: "images/psandwich13.jpg",
+        },
+        {
+          name: "Mozzarella Basil Fusion",
+          description: "A savory combination of mozzarella cheese, tomatoes, and basil for a fresh, delicious sandwich.",
+          price: 5.99,
+          image: "images/psandwich14.jpg",
+        },
+        {
+          name: "Basil & Mozzarella Treat",
+          description: "Mozzarella, tomatoes, and basil come together in this light and flavorful sandwich.",
+          price: 5.99,
+          image: "images/psandwich15.jpg",
+        },
+        {
+          name: "Margherita Fresh Fusion",
+          description: "A light and tasty sandwich with fresh mozzarella, sweet tomatoes, and aromatic basil leaves.",
+          price: 5.99,
+          image: "images/psandwich16.jpg",
+        },
+        {
+          name: "Simple Margherita",
+          description: "Enjoy the simplicity of mozzarella cheese, tomatoes, and fresh basil leaves in this delicious sandwich.",
+          price: 5.99,
+          image: "images/psandwich17.jpg",
+        },
+        {
+          name: "Basil Mozzarella Burst",
+          description: "A perfect blend of mozzarella, tomatoes, and basil for a truly refreshing sandwich.",
+          price: 5.99,
+          image: "images/psandwich18.jpg",
+        }
+      ];
+
+
+      const container = document.getElementById("showPizzaSandwichData");
+      pizzaSandwichData.forEach((sandwich) => {
+        const sandwichHTML = `
+            <div class="col-lg-4 d-flex mb-5">
+              <div class="services-wrap d-flex ">
+                <a
+                  href="#"
+                  class="img"
+                  style="background-image: url(${sandwich.image})"
+                ></a>
+                <div class="text p-4">
+                  <h3>${sandwich.name}</h3>
+                  <p class='text-white'>${sandwich.description}</p>
+                  <p class="price">
+                    <span>$${sandwich.price.toFixed(2)}</span>
+                    <a href="ordernow.html" class="ml-2 btn btn-white btn-outline-white">Order</a>
+                  </p>
+                  
+                </div>
+              </div>
+            </div>
+          `;
+        container.innerHTML += sandwichHTML;
+      });
+    </script>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery-migrate-3.0.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.easing.1.3.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.stellar.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.animateNumber.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/bootstrap-datepicker.js"></script>
+    <script src="js/jquery.timepicker.min.js"></script>
+    <script src="js/scrollax.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/navbar.js"></script>
+  </body>
+</html>

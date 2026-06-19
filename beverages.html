@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Shale Beverages</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Josefin+Sans"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Nothing+You+Could+Do"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css" />
+    <link rel="stylesheet" href="css/animate.css" />
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="css/magnific-popup.css" />
+
+    <link rel="stylesheet" href="css/ionicons.min.css" />
+    <link rel="stylesheet" href="css/bootstrap-datepicker.css" />
+    <link rel="stylesheet" href="css/jquery.timepicker.css" />
+    <link rel="stylesheet" href="css/flaticon.css" />
+    <link rel="stylesheet" href="css/icomoon.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light"
+      id="myNavbar"
+    ></nav>
+    <div class="container-wrap mt-5 mb-5"> <h1 class="text-whit text-center">BEVERGES</h1></div>
+    <div class="container-wrap mt-5 mb-5">
+      <div class="row no-gutters d-flex" id="showBeverageData"></div>
+    </div>
+
+    <footer class="ftco-footer ftco-section img" id="myfooter">
+      <div class="overlay"></div>
+    </footer>
+
+    <script>
+      var beverageData = [
+  {
+    name: "Zesty Lemon Splash",
+    description: "Citrusy and refreshing.",
+    price: 3.49,
+    image: "images/lemon.jpg",
+  },
+  {
+    name: "Cool Brew Iced Coffee",
+    description: "Chilled coffee with creamy richness.",
+    price: 3.99,
+    image: "images/coffee.jpg",
+  },
+  {
+    name: "Tropical Mango Bliss",
+    description: "Sweet and tropical mango blend.",
+    price: 4.79,
+    image: "images/mango.jpg",
+  },
+  {
+    name: "Berrylicious Shake",
+    description: "Creamy strawberry with whipped cream.",
+    price: 4.19,
+    image: "images/sshake.jpg",
+  },
+  {
+    name: "Bubbly Sparkler",
+    description: "Crisp and bubbly refreshment.",
+    price: 2.49,
+    image: "images/swater.jpg",
+  },
+  {
+    name: "Marshmallow Hot Cocoa",
+    description: "Rich chocolate with fluffy marshmallows.",
+    price: 3.29,
+    image: "images/hotc.jpg",
+  },
+  {
+    name: "Cocacola",
+    description: "Classic whiskey cocktail.",
+    price: 3.19,
+    image: "images/b1.jpg",
+  },
+  {
+    name: "Cola drink",
+    description: "Chilled cola drink.",
+    price: 3.39,
+    image: "images/b2.jpg",
+  },
+  {
+    name: "Fizzy Drinks",
+    description: "Colorful fizzy drinks.",
+    price: 3.59,
+    image: "images/b3.jpg",
+  },
+  {
+    name: "Cocktail",
+    description: "Cocktail Collection.",
+    price: 3.49,
+    image: "images/b4.jpg",
+  },
+  {
+    name: "Champagne Toast",
+    description: "Celebration, Champagne, Glass.",
+    price: 3.79,
+    image: "images/b5.jpg",
+  },
+  {
+    name: "Pure Zest",
+    description: "Fresh lime extract",
+    price: 3.29,
+    image: "images/b6.jpg",
+  },
+  {
+    name: "Citrus Bliss",
+    description: "Smooth, tangy sip.",
+    price: 3.69,
+    image: "images/b7.jpg",
+  },
+  {
+    name: "Lime Essence",
+    description: "Pure citrus boost.",
+    price: 3.19,
+    image: "images/b18.jpg",
+  },
+  {
+    name: "Zesty Splash",
+    description: "Sharp, juicy burst.",
+    price: 3.49,
+    image: "images/b9.jpg",
+  },
+  {
+    name: "Apple Juice",
+    description: "Sweet, crisp, smooth .",
+    price: 3.79,
+    image: "images/b10.jpg",
+  },
+  {
+    name: "Citrus Pop",
+    description: " Tart, refreshing bubbles.",
+    price: 3.89,
+    image: "images/b11.jpg",
+  },
+  {
+    name: "Silky Cocoa Delight",
+    description: "Rich chocolate topped with marshmallows.",
+    price: 3.29,
+    image: "images/b12.jpg",
+  },
+  {
+    name: "Velvety Hot Chocolate",
+    description: "Sweet, creamy chocolate drink with marshmallows.",
+    price: 3.59,
+    image: "images/b13.jpg",
+  },
+  {
+    name: "Creamy Chocolate Dream",
+    description: "Rich and creamy chocolate with a marshmallow topping.",
+    price: 3.49,
+    image: "images/b14.jpg",
+  },
+  {
+    name: "Kiwi, strawberry, orangejuice",
+    description: "Refreshing , vibrant ,bold",
+    price: 3.79,
+    image: "images/b15.jpg",
+  },
+  {
+    name: "Neon Burst",
+    description: " Bright, tangy fizz.",
+    price: 3.89,
+    image: "images/b16.jpg",
+  },
+  {
+    name: "Frost Lime.",
+    description: "Icy, citrus splash.",
+    price: 3.29,
+    image: "images/b17.jpg",
+  },
+  {
+    name: "Tart Shake",
+    description: "Rich, frothy lime.",
+    price: 3.69,
+    image: "images/b19.jpg",
+  },
+];
+
+
+      const container = document.getElementById("showBeverageData");
+      beverageData.forEach((beverage) => {
+        const beverageHTML = `
+            <div class="col-lg-4 d-flex">
+              <div class="services-wrap d-flex mb-5">
+                <a
+                  href="#"
+                  class="img"
+                  style="background-image: url(${beverage.image})"
+                ></a>
+                <div class="text p-4">
+                  <h3>${beverage.name}</h3>
+                  <p class='text-white'>${beverage.description}</p>
+                  <p class="price">
+                    <span>$${beverage.price.toFixed(2)}</span>
+                    <a href="ordernow.html" class="ml-2 btn btn-white btn-outline-white">Order</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          `;
+        container.innerHTML += beverageHTML;
+      });
+    </script>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery-migrate-3.0.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.easing.1.3.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.stellar.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.animateNumber.min.js"></script>
+    <script src="js/bootstrap-datepicker.js"></script>
+    <script src="js/jquery.timepicker.min.js"></script>
+    <script src="js/scrollax.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/navbar.js"></script>
+  </body>
+</html>

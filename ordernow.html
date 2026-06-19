@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Shale Pizza</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css?family=Josefin+Sans" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css?family=Nothing+You+Could+Do" rel="stylesheet" />
+  <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css" />
+  <link rel="stylesheet" href="css/animate.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="myNavbar"></nav>
+
+  <div class="container mt-5">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="card shadow-lg p-4">
+          <h2 class="text-center mb-4">Order Now</h2>
+          <form id="orderForm" novalidate>
+            <div class="mb-3">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Enter your name" required />
+              <div class="invalid-feedback">Please enter your name.</div>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="Enter your email" required />
+              <div class="invalid-feedback">Please enter a valid email.</div>
+            </div>
+            <div class="mb-3">
+              <label for="phone" class="form-label">Phone Number</label>
+              <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number" required />
+              <div class="invalid-feedback">
+                Please enter your phone number.
+              </div>
+            </div>
+            <div class="mb-3">
+              <label for="address" class="form-label">Address</label>
+              <textarea class="form-control" id="address" rows="3" placeholder="Enter your address" required></textarea>
+              <div class="invalid-feedback">Please enter your address.</div>
+            </div>
+            <div class="mb-3">
+              <label for="foodType" class="form-label">Select Item</label>
+              <select class="form-control" id="foodType" required>
+                <option class="form-control" style="color: black !important" disabled selected>Choose...</option>
+                <optgroup label="Pizzas">
+                  <option value="margherita" style="color: black !important">Margherita</option>
+                  <option value="pepperoni" style="color: black !important">Pepperoni</option>
+                  <option value="bbqChicken" style="color: black !important">BBQ Chicken</option>
+                  <option value="meatLovers" style="color: black !important">Meat Lovers</option>
+                  <option value="vegetarian" style="color: black !important">Vegetarian</option>
+                  <option value="hawaiian" style="color: black !important">Hawaiian</option>
+                  <option value="buffaloChicken" style="color: black !important">Buffalo Chicken</option>
+                  <option value="cheeseLovers" style="color: black !important">Cheese Lover's</option>
+                  <option value="sausagePeppers" style="color: black !important">Sausage & Peppers</option>
+                  <option value="pepperoniMushroom" style="color: black !important">Pepperoni & Mushroom</option>
+                  <option value="veggieSupreme" style="color: black !important">Veggie Supreme</option>
+                  <option value="fourCheese" style="color: black !important">Classic Four Cheese</option>
+                  <option value="spicyItalian" style="color: black !important">Spicy Italian</option>
+                  <option value="chickenAlfredo" style="color: black !important">Chicken Alfredo</option>
+                  <option value="seafoodDelight" style="color: black !important">Seafood Delight</option>
+                  <option value="pestoChicken" style="color: black !important">Pesto Chicken</option>
+                  <option value="steakCheese" style="color: black !important">Steak & Cheese</option>
+                  <option value="margaritaSupreme" style="color: black !important">Margarita Supreme</option>
+                  <option value="tacoPizza" style="color: black !important">Taco Pizza</option>
+                  <option value="chickenBaconRanch" style="color: black !important">Chicken Bacon Ranch</option>
+                  <option value="phillyCheesesteak" style="color: black !important">Philly Cheesesteak</option>
+                  <option value="bbqMeatball" style="color: black !important">BBQ Meatball</option>
+                  <option value="pineappleHam" style="color: black !important">Pineapple & Ham</option>
+                </optgroup>
+                <optgroup label="Garlic Bread">
+                  <option value="classicGarlicBread" style="color: black !important">Classic Garlic Bread</option>
+                  <option value="cheesyGarlicBread" style="color: black !important">Cheesy Garlic Bread</option>
+                  <option value="spicyGarlicBread" style="color: black !important">Spicy Garlic Bread</option>
+                  <option value="herbGarlicBread" style="color: black !important">Herb Infused Garlic Bread</option>
+                  <option value="stuffedGarlicBread" style="color: black !important">Stuffed Garlic Bread</option>
+                  <option value="veganGarlicBread" style="color: black !important">Vegan Garlic Bread</option>
+                  <option value="veganGarlicBreadRoastedTomatoes" style="color: black !important">Vegan Garlic Bread
+                    with Roasted Tomatoes</option>
+                  <option value="veganGarlicBreadBasil" style="color: black !important">Vegan Garlic Bread with Basil
+                  </option>
+                  <option value="veganGarlicBreadRedOnion" style="color: black !important">Vegan Garlic Bread with Red
+                    Onion</option>
+                  <option value="veganGarlicBreadMushrooms" style="color: black !important">Vegan Garlic Bread with
+                    Mushrooms</option>
+                  <option value="veganGarlicBreadChives" style="color: black !important">Vegan Garlic Bread with Chives
+                  </option>
+                  <option value="veganGarlicBreadSmokedPaprika" style="color: black !important">Vegan Garlic Bread with
+                    Smoked Paprika</option>
+                  <option value="veganGarlicBreadSundriedTomatoes" style="color: black !important">Vegan Garlic Bread
+                    with Sundried Tomatoes</option>
+                  <option value="veganGarlicBreadAvocado" style="color: black !important">Vegan Garlic Bread with
+                    Avocado</option>
+                  <option value="veganGarlicBreadLemonZest" style="color: black !important">Vegan Garlic Bread with
+                    Lemon Zest</option>
+                  <option value="veganGarlicBreadSpinach" style="color: black !important">Vegan Garlic Bread with
+                    Spinach</option>
+                  <option value="veganGarlicBreadCaramelizedOnions" style="color: black !important">Vegan Garlic Bread
+                    with Caramelized Onions</option>
+                  <option value="veganGarlicBreadArugula" style="color: black !important">Vegan Garlic Bread with
+                    Arugula</option>
+                  <option value="veganGarlicBreadSeaSalt" style="color: black !important">Vegan Garlic Bread with Sea
+                    Salt</option>
+                  <option value="veganGarlicBreadVeganCheese" style="color: black !important">Vegan Garlic Bread with
+                    Vegan Cheese</option>
+                  <option value="veganGarlicBreadKale" style="color: black !important">Vegan Garlic Bread with Kale
+                  </option>
+                  <option value="veganGarlicBreadPesto" style="color: black !important">Vegan Garlic Bread with Pesto
+                  </option>
+                  <option value="veganGarlicBreadRoastedBellPeppers" style="color: black !important">Vegan Garlic Bread
+                    with Roasted Bell Peppers</option>
+                  <option value="veganGarlicBreadCumin" style="color: black !important">Vegan Garlic Bread with Cumin
+                  </option>
+                </optgroup>
+                <optgroup label="desserts">
+                  <option value="moltenChocolate" style="color: black !important">Molten Chocolate Explosion</option>
+                  <option value="tiramisu" style="color: black !important">Espresso Delight Tiramisu</option>
+                  <option value="cheesecake" style="color: black !important">New York Dream Cheesecake</option>
+                  <option value="tropicalSundae" style="color: black !important">Tropical Sundae</option>
+                  <option value="applePie" style="color: black !important">Cinnamon Spice Apple Pie</option>
+                  <option value="brownies" style="color: black !important">Chocolate Fudge Brownies</option>
+                  <option value="doubleBiscuits" style="color: black !important">Double Biscuits</option>
+                  <option value="peanutButterBiscuits" style="color: black !important">Peanut Butter Biscuits</option>
+                  <option value="caramelBrownies" style="color: black !important">Caramel Drizzle Brownies</option>
+                  <option value="crispyBrownies" style="color: black !important">Crispy Top Brownies</option>
+                  <option value="ultimateBrownies" style="color: black !important">Ultimate Chocolate Brownies</option>
+                  <option value="lavaCake" style="color: black !important">Chocolate Lava Cake</option>
+                  <option value="raspberrySwirl" style="color: black !important">Raspberry Swirl Brownies</option>
+                  <option value="whiteChocoBrownies" style="color: black !important">White Chocolate Chip Brownies
+                  </option>
+                  <option value="hazelnutBrownies" style="color: black !important">Hazelnut Brownies</option>
+                  <option value="mangoCup" style="color: black !important">Mango Cup</option>
+                  <option value="coffeeBrownies" style="color: black !important">Coffee Brownies</option>
+                  <option value="iceCream" style="color: black !important">Ice Cream</option>
+                  <option value="vanillaIceCream" style="color: black !important">Vanilla Ice Cream</option>
+                </optgroup>
+                <optgroup label="Drinks">
+                  <option value="zestyLemon" style="color: black !important">Zesty Lemon Splash</option>
+                  <option value="icedCoffee" style="color: black !important">Cool Brew Iced Coffee</option>
+                  <option value="mangoBliss" style="color: black !important">Tropical Mango Bliss</option>
+                  <option value="berryShake" style="color: black !important">Berrylicious Shake</option>
+                  <option value="bubblySparkler" style="color: black !important">Bubbly Sparkler</option>
+                  <option value="hotCocoa" style="color: black !important">Marshmallow Hot Cocoa</option>
+                  <option value="cocaCola" style="color: black !important">Coca-Cola</option>
+                  <option value="colaDrink" style="color: black !important">Cola Drink</option>
+                  <option value="fizzyDrinks" style="color: black !important">Fizzy Drinks</option>
+                  <option value="cocktail" style="color: black !important">Cocktail</option>
+                  <option value="champagne" style="color: black !important">Champagne Toast</option>
+                  <option value="appleJuice" style="color: black !important">Apple Juice</option>
+                  <option value="citrusPop" style="color: black !important">Citrus Pop</option>
+                  <option value="kiwiStrawberryJuice" style="color: black !important">Kiwi, Strawberry, Orange Juice
+                  </option>
+                  <option value="neonBurst" style="color: black !important">Neon Burst</option>
+                  <option value="frostLime" style="color: black !important">Frost Lime</option>
+                  <option value="tartShake" style="color: black !important">Tart Shake</option>
+                </optgroup>
+              </select>
+              <div class="invalid-feedback">Please select an item.</div>
+            </div>
+            <div class="mb-3">
+              <label for="quantity" class="form-label">Quantity</label>
+              <input type="number" class="form-control" id="quantity" min="1" value="1" required />
+              <div class="invalid-feedback">
+                Please enter a valid quantity.
+              </div>
+            </div>
+            <div class="mb-3">
+              <label for="notes" class="form-label">Additional Notes</label>
+              <textarea class="form-control" id="notes" rows="2" placeholder="Any special instructions?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-warning w-100">
+              Place Order
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    &copy; 2025 Shale Pizza. All rights reserved.
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script>
+   (function () {
+        "use strict";
+        var form = document.querySelector("#orderForm");
+
+        form.addEventListener(
+          "submit",
+          function (event) {
+            event.preventDefault();
+            event.stopPropagation();
+
+            if (!form.checkValidity()) {
+              Swal.fire({
+                toast: true,
+                position: "top-end",
+                icon: "error",
+                title: "Please fill in all required fields correctly!",
+                showConfirmButton: false,
+                timer: 5000,
+              });
+            } else {
+              Swal.fire({
+                toast: true,
+                position: "top-end",
+                icon: "success",
+                title: "Your order is placed!",
+                showConfirmButton: false,
+                timer: 5000,
+              });
+              setTimeout(function () {
+                window.location.href = "index.html ";
+              }, 5000);
+            }
+
+            form.classList.add("was-validated");
+          },
+          false
+        );
+      })();
+    </script>
+  
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/bootstrap-datepicker.js"></script>
+  <script src="js/jquery.timepicker.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/navbar.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Shale Desserts</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css?family=Josefin+Sans" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css?family=Nothing+You+Could+Do" rel="stylesheet" />
+  <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css" />
+  <link rel="stylesheet" href="css/animate.css" />
+  <link rel="stylesheet" href="css/owl.carousel.min.css" />
+  <link rel="stylesheet" href="css/owl.theme.default.min.css" />
+  <link rel="stylesheet" href="css/magnific-popup.css" />
+  <link rel="stylesheet" href="css/aos.css" />
+  <link rel="stylesheet" href="css/ionicons.min.css" />
+  <link rel="stylesheet" href="css/bootstrap-datepicker.css" />
+  <link rel="stylesheet" href="css/jquery.timepicker.css" />
+  <link rel="stylesheet" href="css/flaticon.css" />
+  <link rel="stylesheet" href="css/icomoon.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body style="overflow-x: hidden !important">
+  <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="myNavbar"></nav>
+  <div class="container-wrap mt-5 mb-5"> <h1 class="text-whit text-center">DESSERTS</h1></div>
+
+  <div class="container-wrap mt-5 mb-5">
+    <div class="row no-gutters d-flex" id="showDessertData"></div>
+  </div>
+
+  <footer class="ftco-footer ftco-section img" id="myfooter">
+    <div class="overlay"></div>
+  </footer>
+
+  <script>
+    var dessertData = [
+      {
+        name: "Molten Chocolate Explosion",
+        description: "Decadent molten cake",
+        price: 5.49,
+        image: "images/clcake.jpg",
+      },
+      {
+        name: "Espresso Delight Tiramisu",
+        description: "Classic espresso-soaked tiramisu",
+        price: 6.99,
+        image: "images/tiramisu.webp",
+      },
+      {
+        name: "New York Dream Cheesecake",
+        description: "Creamy cake with strawberries",
+        price: 5.99,
+        image: "images/chcake.jpg",
+      },
+      {
+        name: "Tropical Sundae",
+        description: "Refreshing vanilla ice cream",
+        price: 4.49,
+        image: "images/icecream.jpg",
+      },
+      {
+        name: "Cinnamon Spice Apple Pie",
+        description: "Spiced apple pie",
+        price: 3.99,
+        image: "images/apie.jpg",
+      },
+      {
+        name: "Chocolate Fudge Brownies",
+        description: "fudgy chocolate brownies",
+        price: 3.49,
+        image: "images/brownies.jpg",
+      },
+      {
+        name: "Double Biscuits",
+        description: "Indulgent, buttery biscuit treat.",
+        price: 3.49,
+        image: "images/d1.jpg",
+      },
+      {
+        name: "Peanut Butter biscuits",
+        description: "Decadent peanut  brownies",
+        price: 3.49,
+        image: "images/d2.jpg",
+      },
+      {
+        name: "Caramel Drizzle Brownies",
+        description: "Caramel-chocolate brownie",
+        price: 3.49,
+        image: "images/d7.jpg",
+      },
+      {
+        name: "Crispy Top Brownies",
+        description: "Crispy chocolate brownie",
+        price: 3.49,
+        image: "images/d4.jpg",
+      },
+      {
+        name: "Ultimate Chocolate Brownies",
+        description: "Ultimate chocolate brownies",
+        price: 3.49,
+        image: "images/d5.jpg",
+      },
+      {
+        name: "chocolate lava cake",
+        description: "Refreshing lava cake",
+        price: 3.49,
+        image: "images/d6.jpg",
+      },
+      {
+        name: "Raspberry Swirl Brownies",
+        description: "Raspberry chocolate swirl",
+        price: 3.49,
+        image: "images/d7.jpg",
+      },
+      {
+        name: "White Chocolate Chip Brownies",
+        description: "Sweet white chocolate",
+        price: 3.49,
+        image: "images/d8.jpg",
+      },
+      {
+        name: "Gooey Center Brownies",
+        description: "Fudgy gooey center",
+        price: 3.49,
+        image: "images/d9.jpg",
+      },
+      {
+        name: "Chocolate Chip Brownies",
+        description: "Classic chocolate chips",
+        price: 3.49,
+        image: "images/d10.jpg",
+      },
+      {
+        name: "Chocolate lava cake",
+        description: " Classic chocolate lava cake",
+        price: 3.49,
+        image: "images/d11.jpg",
+      }
+      ,
+      {
+        name: "Hazelnut Brownies",
+        description: "Nutty hazelnut chocolate brownies",
+        price: 3.49,
+        image: "images/d12.jpg",
+      },
+      {
+        name: "Chocolate Mint Brownies",
+        description: "Minty fudgy chocolate brownies",
+        price: 3.49,
+        image: "images/d13.jpg",
+      },
+      {
+        name: "Mango Cup",
+        description: "Tropical, Sweet, Refreshing",
+        price: 2.99,
+        image: "images/d14.jpg"
+      },
+      {
+        name: "Coffee Brownies",
+        description: "Coffee-flavored fudgy brownies",
+        price: 3.49,
+        image: "images/d15.jpg",
+      },
+      {
+        name: "Ice Cream",
+        description: "Creamy, Sweet, Chill",
+        price: 2.99,
+        image: "images/d16.jpg"
+      },
+
+      {
+        name: "vanilla ice-cream",
+        description: "Rich and creamy",
+        price: 3.49,
+        image: "images/d17.jpg",
+      },
+      {
+        name: "Ice Cream",
+        description: "Creamy, Sweet, Refreshing",
+        price: 2.99,
+        image: "images/icecream.jpg"
+      },
+    ];
+const container = document.getElementById("showDessertData");
+    dessertData.forEach((dessert) => {
+      const dessertHTML = `
+          <div class="col-lg-4 d-flex mb-5 ">
+            <div class="services-wrap d-flex ">
+              <a
+                href="#"
+                class="img"
+                style="background-image: url(${dessert.image}); background-size: cover; background-position: center; width: 100%; height: 300px;"
+              ></a>
+              <div class="text p-4">
+                <h3>${dessert.name}</h3>
+                <p class='text-white'>${dessert.description}</p>
+                <p class="price">
+                  <span>$${dessert.price.toFixed(2)}</span>
+                  <a href="ordernow.html" class="ml-2 btn btn-white btn-outline-white">Order</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        `;
+      container.innerHTML += dessertHTML;
+    });
+  </script>
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/bootstrap-datepicker.js"></script>
+  <script src="js/jquery.timepicker.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/navbar.js"></script>
+</body>
+
+</html>

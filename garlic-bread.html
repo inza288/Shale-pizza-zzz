@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Shale Garlic Breads</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Josefin+Sans"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Nothing+You+Could+Do"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css" />
+    <link rel="stylesheet" href="css/animate.css" />
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="css/magnific-popup.css" />
+    <link rel="stylesheet" href="css/aos.css" />
+    <link rel="stylesheet" href="css/ionicons.min.css" />
+    <link rel="stylesheet" href="css/bootstrap-datepicker.css" />
+    <link rel="stylesheet" href="css/jquery.timepicker.css" />
+    <link rel="stylesheet" href="css/flaticon.css" />
+    <link rel="stylesheet" href="css/icomoon.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light"
+      id="myNavbar"
+    ></nav>
+    <div class="container-wrap mt-5 mb-5"> <h1 class="text-whit text-center">GARLIC-BREAD</h1></div>
+
+    <div class="container-wrap mt-5 mb-5">
+      <div class="row no-gutters d-flex" id="showGarlicBreadData"></div>
+    </div>
+
+    <footer class="ftco-footer ftco-section img" id="myfooter">
+      <div class="overlay"></div>
+    </footer>
+
+    <script>
+      var garlicBreadData = [
+  {
+    name: "Classic Garlic Bread",
+    description:
+      "Traditional crispy garlic bread, made with butter and a touch of parsley for a timeless flavor.",
+    price: 4.99,
+    image: "images/g1.jpg",
+  },
+  {
+    name: "Cheesy Garlic Bread",
+    description:
+      "A garlic bread delight topped with gooey melted mozzarella cheese, making every bite irresistible.",
+    price: 6.49,
+    image: "images/g2.jpg",
+  },
+  {
+    name: "Spicy Garlic Bread",
+    description:
+      "A bold and spicy twist with chili flakes and jalapeños on warm garlic buttered bread.",
+    price: 5.49,
+    image: "images/g3.jpg",
+  },
+  {
+    name: "Herb Infused Garlic Bread",
+    description:
+      "A fragrant blend of Italian herbs and a sprinkle of parmesan cheese on golden garlic bread.",
+    price: 5.99,
+    image: "images/g4.jpg",
+  },
+  {
+    name: "Stuffed Garlic Bread",
+    description:
+      "Fluffy garlic bread filled with melted cheese, served alongside tangy marinara dipping sauce.",
+    price: 7.49,
+    image: "images/g5.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread",
+    description:
+      "Dairy-free and packed with flavor, made with olive oil and a generous sprinkle of nutritional yeast.",
+    price: 4.99,
+    image: "images/g6.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Roasted Tomatoes",
+    description:
+      "A dairy-free version of garlic bread, featuring roasted tomatoes and a sprinkle of nutritional yeast.",
+    price: 4.99,
+    image: "images/g7.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Basil",
+    description:
+      "A twist on the classic, featuring a burst of fresh basil and the richness of olive oil.",
+    price: 4.99,
+    image: "images/g24.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Red Onion",
+    description:
+      "Flavored with savory garlic and topped with sweet caramelized red onions for extra depth.",
+    price: 4.99,
+    image: "images/g9.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Mushrooms",
+    description:
+      "A hearty garlic bread with sautéed mushrooms, packed with earthy and rich flavors.",
+    price: 4.99,
+    image: "images/g10.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Chives",
+    description:
+      "A dairy-free option, topped with fresh chives and an extra drizzle of olive oil for a savory touch.",
+    price: 4.99,
+    image: "images/g23.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Smoked Paprika",
+    description:
+      "A smoky kick of paprika elevates this dairy-free garlic bread, topped with nutritional yeast.",
+    price: 4.99,
+    image: "images/g11.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Sundried Tomatoes",
+    description:
+      "Packed with the rich flavors of sundried tomatoes and garlic, perfect for any vegan enthusiast.",
+    price: 4.99,
+    image: "images/g12.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Avocado",
+    description:
+      "A creamy, rich avocado spread atop crispy garlic bread, offering a fresh twist on the classic.",
+    price: 4.99,
+    image: "images/g6.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Lemon Zest",
+    description:
+      "A refreshing citrusy twist with lemon zest on dairy-free garlic bread.",
+    price: 4.99,
+    image: "images/g13.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Spinach",
+    description:
+      "Healthy and flavorful, with fresh spinach leaves combined with garlic and olive oil.",
+    price: 4.99,
+    image: "images/g14.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Caramelized Onions",
+    description:
+      "A sweet and savory combination of caramelized onions and garlicky goodness.",
+    price: 4.99,
+    image: "images/g15.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Arugula",
+    description:
+      "A peppery bite from fresh arugula, combined with the rich flavors of olive oil and garlic.",
+    price: 4.99,
+    image: "images/g16.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Sea Salt",
+    description:
+      "Simple, yet satisfying, with a sprinkle of coarse sea salt over the garlic buttered bread.",
+    price: 4.99,
+    image: "images/g17.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Vegan Cheese",
+    description:
+      "Topped with rich, melty vegan cheese for a comforting dairy-free experience.",
+    price: 4.99,
+    image: "images/g18.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Kale",
+    description:
+      "A hearty addition of fresh kale on top of crispy garlic bread, made with olive oil and nutritional yeast.",
+    price: 4.99,
+    image: "images/g19.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Pesto",
+    description:
+      "A vegan delight, topped with fresh pesto and garlic for a burst of flavor.",
+    price: 4.99,
+    image: "images/g20.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Roasted Bell Peppers",
+    description:
+      "Dairy-free garlic bread enhanced with sweet roasted bell peppers for added flavor and color.",
+    price: 4.99,
+    image: "images/g13.jpg",
+  },
+  {
+    name: "Vegan Garlic Bread with Cumin",
+    description:
+      "A unique twist with aromatic cumin seeds blended into the garlic butter, for a fragrant flavor.",
+    price: 4.99,
+    image: "images/g22.jpg",
+  },
+];
+
+
+      const container = document.getElementById("showGarlicBreadData");
+      garlicBreadData.forEach((bread) => {
+        const breadHTML = `
+            <div class="col-lg-4 d-flex mb-5">
+              <div class="services-wrap d-flex ">
+                <a
+                  href="#"
+                  class="img"
+                  style="background-image: url(${bread.image})"
+                ></a>
+                <div class="text p-4">
+                  <h3>${bread.name}</h3>
+                  <p class='text-white'>${bread.description}</p>
+                  <p class="price">
+                    <span>$${bread.price.toFixed(2)}</span>
+                    <a href="ordernow.html" class="ml-2 btn btn-white btn-outline-white">Order</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          `;
+        container.innerHTML += breadHTML;
+      });
+    </script>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery-migrate-3.0.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.easing.1.3.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.stellar.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.animateNumber.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/bootstrap-datepicker.js"></script>
+    <script src="js/jquery.timepicker.min.js"></script>
+    <script src="js/scrollax.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/navbar.js"></script>
+  </body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Shale Pizza</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Josefin+Sans"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Nothing+You+Could+Do"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css" />
+    <link rel="stylesheet" href="css/animate.css" />
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="css/magnific-popup.css" />
+    <link rel="stylesheet" href="css/aos.css" />
+    <link rel="stylesheet" href="css/ionicons.min.css" />
+    <link rel="stylesheet" href="css/bootstrap-datepicker.css" />
+    <link rel="stylesheet" href="css/jquery.timepicker.css" />
+    <link rel="stylesheet" href="css/flaticon.css" />
+    <link rel="stylesheet" href="css/icomoon.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body style="overflow-x: hidden;">
+    <nav
+      class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light"
+      id="myNavbar"
+    ></nav>
+    <div class="container-wrap mt-5 mb-5"> <h1 class="text-whit text-center">PIZZA</h1></div>
+    <div class="container-wrap mt-5 mb-5">
+      <div class="row no-gutters d-flex" id="showPizzaData"></div>
+    </div>
+
+    <footer class="ftco-footer ftco-section img" id="myfooter">
+      <div class="overlay"></div>
+    </footer>
+
+    <script>
+     var pizzaData = [
+    {
+        name: "Margherita",
+        description: "Classic pizza with tomato, fresh mozzarella, basil, and olive oil.",
+        price: 22,
+        image: "images/pizza2.jpeg",
+    },
+    {
+        name: "Pepperoni",
+        description: "A crowd favorite with pepperoni slices and melted mozzarella.",
+        price: 2.9,
+        image: "images/pizza5.jpeg",
+    },
+    {
+        name: "BBQ Chicken",
+        description: "Tender grilled chicken, BBQ sauce, red onions, and mozzarella cheese.",
+        price: 2.9,
+        image: "images/pizza3.jpeg",
+    },
+    {
+        name: "Meat Lovers",
+        description: "Pepperoni, sausage, bacon, and ham piled high with mozzarella cheese.",
+        price: 2.9,
+        image: "images/pizza8.jpeg",
+    },
+    {
+        name: "Vegetarian",
+        description: "Loaded with fresh vegetables including bell peppers, onions, mushrooms, and olives.",
+        price: 2.9,
+        image: "images/pizza5.jpeg",
+    },
+    {
+        name: "Hawaiian",
+        description: "Ham, pineapple, and mozzarella on a delicious crust.",
+        price: 2.9,
+        image: "images/pizza6.jpeg",
+    },
+    {
+        name: "Buffalo Chicken",
+        description: "Spicy buffalo chicken, ranch dressing, and mozzarella cheese.",
+        price: 2.9,
+        image: "images/pizza7.jpeg",
+    },
+    {
+        name: "Cheese Lover's",
+        description: "A cheesy blend of mozzarella, cheddar, parmesan, and ricotta.",
+        price: 2.9,
+        image: "images/pizza8.jpeg",
+    },
+    {
+        name: "BBQ Chicken",
+        description: "Tender BBQ chicken, caramelized onions, and smoky sauce on a cheesy base.",
+        price: 2.9,
+        image: "images/pizza9.jpeg",
+    },
+    {
+        name: "Sausage & Peppers",
+        description: "Italian sausage, bell peppers, and onions on a classic crust.",
+        price: 2.9,
+        image: "images/pizza10.jpeg",
+    },
+    {
+        name: "Pepperoni & Mushroom",
+        description: "Pepperoni slices topped with fresh mushrooms and mozzarella cheese.",
+        price: 2.9,
+        image: "images/pizza11.jpeg",
+    },
+    {
+        name: "Veggie Supreme",
+        description: "Spinach, bell peppers, mushrooms, olives, and tomatoes on a crispy crust.",
+        price: 2.9,
+        image: "images/pizza12.jpeg",
+    },
+    {
+        name: "Classic Four Cheese",
+        description: "A blend of mozzarella, cheddar, parmesan, and ricotta cheeses.",
+        price: 2.9,
+        image: "images/pizza13.png",
+    },
+    {
+        name: "Spicy Italian",
+        description: "Salami, pepperoni, spicy sausage, and mozzarella cheese.",
+        price: 2.9,
+        image: "images/pizza14.webp",
+    },
+    {
+        name: "Chicken Alfredo",
+        description: "Grilled chicken with Alfredo sauce and mozzarella cheese.",
+        price: 2.9,
+        image: "images/pizza15.jpg",
+    },
+    {
+        name: "Seafood Delight",
+        description: "Shrimp, crab, and scallops with mozzarella cheese on a garlic butter crust.",
+        price: 2.9,
+        image: "images/pizza16.jpg",
+    },
+    {
+        name: "Pesto Chicken",
+        description: "Grilled chicken, pesto sauce, and mozzarella cheese.",
+        price: 2.9,
+        image: "images/pizza17.jpg",
+    },
+    {
+        name: "Steak & Cheese",
+        description: "Tender steak, onions, peppers, and cheese on a savory crust.",
+        price: 2.9,
+        image: "images/pizza18.jpg",
+    },
+    {
+        name: "Margarita Supreme",
+        description: "Fresh mozzarella, basil, tomato, and balsamic drizzle.",
+        price: 2.9,
+        image: "images/pizza19.jpg",
+    },
+    {
+        name: "Taco Pizza",
+        description: "Seasoned beef, cheddar cheese, lettuce, tomatoes, and taco sauce.",
+        price: 2.9,
+        image: "images/pizza20.jpg",
+    },
+    {
+        name: "Chicken Bacon Ranch",
+        description: "Grilled chicken, crispy bacon, and ranch dressing on a cheesy crust.",
+        price: 2.9,
+        image: "images/pizza25.jpg",
+    },
+    {
+        name: "Philly Cheesesteak",
+        description: "Sliced steak, onions, bell peppers, and cheese on a soft crust.",
+        price: 2.9,
+        image: "images/pizza26.jpg",
+    },
+    {
+        name: "BBQ Meatball",
+        description: "Homemade meatballs, BBQ sauce, and mozzarella cheese.",
+        price: 2.9,
+        image: "images/pizza27.jpg",
+    },
+    {
+        name: "Pineapple & Ham",
+        description: "Sweet pineapple and savory ham on a cheese-filled crust.",
+        price: 2.9,
+        image: "images/pizza28.jpg",
+    },
+];
+
+      const container = document.getElementById("showPizzaData");
+      pizzaData.forEach((pizza, index) => {
+        const pizzaHTML = `
+    <div class="col-lg-4 d-flex mb-5">
+      <div class="services-wrap d-flex">
+        <a
+          href="productDetail.html?id=${index}"
+          class="img"
+          style="background-image: url(${pizza.image})"
+        ></a>
+        <div class="text p-4">
+          <h3>${pizza.name}</h3>
+          <p class='text-white'>${pizza.description}</p>
+          <p class="price">
+            <span>$${pizza.price.toFixed(2)}</span>
+            <a href="ordernow.html" class="ml-2 btn btn-white btn-outline-white">Order</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  `;
+        container.innerHTML += pizzaHTML;
+      });
+    </script>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery-migrate-3.0.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.easing.1.3.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.stellar.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.animateNumber.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/bootstrap-datepicker.js"></script>
+    <script src="js/jquery.timepicker.min.js"></script>
+    <script src="js/scrollax.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/navbar.js"></script>
+  </body>
+</html>
